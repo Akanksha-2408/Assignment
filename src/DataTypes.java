@@ -28,8 +28,8 @@ public class DataTypes {
         System.out.println("double hr: " + hr);
 
         //Explicit
-        double dob = 1.456;
-        float flo = (double)dob;  // Not possible
+        double dob = 1.456d;
+//        float flo = (double)dob;  // Not possible
         System.out.println("double dob: " + sal);
         System.out.println("float flo: " + hr);
     }

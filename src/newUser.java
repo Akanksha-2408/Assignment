@@ -8,10 +8,6 @@ public class newUser {
     String name;
     static Map<Integer, String> map = new HashMap<>();
 
-//    public newUser() {
-//        this.id++;
-//    }
-
     public newUser(String name) {
         this.id++;
         this.name = name;
@@ -38,7 +34,8 @@ public class newUser {
                     case 1:
                         System.out.println("Enter username: ");
                         String name = sc.nextLine();
-                        String regex1 = "^[a-zA-Z]+(?:[\\s-'][a-zA-Z]+)*$";
+                        String regex1 = "^[a-zA-Z0-9]+(?:[\\s-'][a-zA-Z0-9]+)*$";
+                        // "^[a-zA-Z0-9]"
                         if (name.matches(regex1)) {
                             if (!map.containsKey(name)) {
                                 map.put(id++, name);
