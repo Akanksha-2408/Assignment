@@ -1,3 +1,5 @@
+package Task1;
+
 public class Order {
     private String customerName;
     private String productName;
@@ -14,3 +16,4 @@ public class Order {
         return "Customer: " + customerName + ", Product: " + productName + ", Quantity: " + quantity;
     }
 }
+
